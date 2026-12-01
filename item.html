@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Details</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="item">
+  <a class="skip" href="#content">Skip to main content</a>
+
+  <!-- HEADER: the same on every page -->
+  <header class="site-header">
+    <div class="inner">
+      <span class="logo" aria-hidden="true">&#9679;</span>
+      <a class="site-name" href="index.html" data-service>Finance Tracker</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" data-text="listTitle">My expenses</a>
+        <a href="#help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <main class="main" id="content" tabindex="-1">
+      <!-- CHECK: the user checks it is the right one before acting -->
+      <a class="back" href="index.html">&larr; Back</a>
+      <h1 id="title">Item</h1>
+
+      <div class="card">
+        <dl class="summary">
+          <div><dt data-text="labelWhen">When</dt><dd id="when"></dd></div>
+          <div><dt data-text="labelWhere">Where</dt><dd id="where"></dd></div>
+          <div><dt data-text="labelDetail">Paid to</dt><dd id="detail"></dd></div>
+          <div><dt data-text="labelPayment">Payment method</dt><dd id="payment"></dd></div>
+        </dl>
+      </div>
+
+      <div class="actions" id="action">
+        <a class="button button-primary" data-id-link="confirm.html" href="confirm.html" data-text="actionButton">Do the action</a>
+      </div>
+
+      <div class="panel-success" id="already" hidden>
+        <h2 data-text="alreadyDone">Already done</h2>
+        <p>Reference <strong id="already-ref"></strong></p>
+      </div>
+    </main>
+
+    <!-- ASIDE: below the content on phones, a side column on wide screens -->
+    <aside class="aside" id="help" aria-labelledby="help-title">
+      <div class="card">
+        <h2 id="help-title" data-text="helpTitle">Need help?</h2>
+        <p data-text="helpText"></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>M40707 student prototype. Expense records are saved in this browser. <a href="#" id="reset">Reset the demo</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

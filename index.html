@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My expenses | Finance Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="list">
+  <a class="skip" href="#content">Skip to main content</a>
+
+  <!-- HEADER: the same on every page -->
+  <header class="site-header">
+    <div class="inner">
+      <span class="logo" aria-hidden="true">&#9679;</span>
+      <a class="site-name" href="index.html" data-service>Finance Tracker</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page" data-text="listTitle">My expenses</a>
+        <a href="#help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <main class="main" id="content" tabindex="-1">
+      <!-- FIND: the user finds the thing they want to act on -->
+      <h1 data-text="listTitle">My expenses</h1>
+      <p class="hint" data-text="listHint"></p>
+
+      <div class="list" id="items"><!-- app.js adds one card per item --></div>
+
+      <!-- The markup for one card. app.js copies it for each item in data.js -->
+      <template id="item-template">
+        <a class="card card-link">
+          <span class="tag"></span>
+          <h2 class="title"></h2>
+          <span class="when"></span><br>
+          <span class="hint where"></span>
+        </a>
+      </template>
+    </main>
+
+    <!-- ASIDE: below the content on phones, a side column on wide screens -->
+    <aside class="aside" id="help" aria-labelledby="help-title">
+      <div class="card">
+        <h2 id="help-title" data-text="helpTitle">Need help?</h2>
+        <p data-text="helpText"></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>M40707 student prototype. Expense records are saved in this browser. <a href="#" id="reset">Reset the demo</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

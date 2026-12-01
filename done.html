@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Done</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="done">
+  <a class="skip" href="#content">Skip to main content</a>
+
+  <!-- HEADER: the same on every page -->
+  <header class="site-header">
+    <div class="inner">
+      <span class="logo" aria-hidden="true">&#9679;</span>
+      <a class="site-name" href="index.html" data-service>Finance Tracker</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" data-text="listTitle">My expenses</a>
+        <a href="#help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <main class="main" id="content" tabindex="-1">
+      <!-- CONFIRM: say what happened, give proof, say what happens next -->
+      <div class="panel-success">
+        <h1 id="done-title" tabindex="-1">Done</h1>
+        <p>Your reference</p>
+        <p class="reference" id="reference"></p>
+      </div>
+
+      <div class="card">
+        <dl class="summary">
+          <div><dt>Expense</dt><dd id="title"></dd></div>
+          <div><dt data-text="labelWhen">When</dt><dd id="when"></dd></div>
+        </dl>
+      </div>
+
+      <h2>What happens next</h2>
+      <ul class="steps" id="next"></ul>
+
+      <div class="actions">
+        <a class="button button-primary" href="index.html">Back to my expenses</a>
+      </div>
+    </main>
+
+    <!-- ASIDE: below the content on phones, a side column on wide screens -->
+    <aside class="aside" id="help" aria-labelledby="help-title">
+      <div class="card">
+        <h2 id="help-title" data-text="helpTitle">Need help?</h2>
+        <p data-text="helpText"></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>M40707 student prototype. Expense records are saved in this browser. <a href="#" id="reset">Reset the demo</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
